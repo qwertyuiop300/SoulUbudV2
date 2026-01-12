@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="loginpage.css">
+</head>
+<body>
+     <div class="container">
+      <div class="left">
+        <h1 class="heading">Hello,<br />Welcome back</h1>
+        <p class="paragraf">Welcome Back To Your Special Place</p>
+        <form class="form">
+          <input type="email" placeholder="Email address" value="" required />
+          <input type="password" placeholder="Password" value="" required />
+          <div class="options">
+            <label
+              ><input type="checkbox" />
+              <p class="paragraf">Remember Me</p></label
+            >
+            <a href="#">Forgot Password?</a>
+          </div>
+          <button type="submit">Sign In</button>
+        </form>
+        <p class="signup">Don't have an account?<a href="#">Sign Up</a></p>
+      </div>
+      <div class="right"></div>
+    </div>
+</body>
+<script>
+    
+
+  const validEmail = "dodemahaputra05@gmail.com";
+  const validPassword = "123";
+
+  document.querySelector(".form").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const emailInput = document.querySelector('input[type="email"]').value;
+    const passInput = document.querySelector('input[type="password"]').value;
+
+    if (emailInput === validEmail && passInput === validPassword) {
+      alert("Login berhasil! Kamu akan diarahkan ke halaman utama.");
+      window.location.href = "index.html"; 
+    } else {
+      alert("Email atau password salah! Coba lagi.");
+    }
+  });
+</script>
+
+
+</html>
